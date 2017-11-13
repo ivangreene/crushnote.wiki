@@ -8,3 +8,5 @@ The workflow for tracking progress/features/issues should go as follows:
 6. When complete, submit pull request to master branch
 
 Project notes should be automatically managed by their rules and will be marked complete/in-progress/to-do appropriately.
+
+These are very general guidelines and should be deviated from as seen fit.
