@@ -22,4 +22,12 @@
 3-Baron:
   Choose another player and secretly compare cards with them. The player with the lower number is out of the round:
     Allow the player to choose another player and compare the cards, eliminating the player with the lowest card (a tie eliminates no one).
+
+2-Priest:
+  Choose one other player and see their hand:
+    For this one specifically we'll need to transmit a message about one other player's hand to the player who played this card.
+
+1-Guard:
+  Choose a player and guess their card in hand (can't guess Guard). If correct, that player is eliminated from the round:
+    Allow the player to choose another player and make a guess at their card. Compare that player's card to the chosen card and eliminate them if it is a match.
 ```
