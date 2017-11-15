@@ -20,3 +20,15 @@ A full (on the server) game state may look something like this:
 ```
 
 The state that any client sees will exclude the `hand` field from all players except their own, and no client will see the `excluded` card.
+
+The cards can be represented something like this for code readability:
+```js
+const PRINCESS = 8,
+      COUNTESS = 7,
+          KING = 6,
+        PRINCE = 5,
+      HANDMAID = 4,
+         BARON = 3,
+        PRIEST = 2,
+         GUARD = 1;
+```
