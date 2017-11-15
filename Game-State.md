@@ -1,16 +1,17 @@
 A full (on the server) game state may look something like this:
 ```js
 {
-  players: [
-    {   
-      playerId: String,
+  playerOrder: [...playerIds], // The order the game will be played. This array stores the keys
+                               // to the `players` object.
+  players: {
+    playerId: {
       eliminated: Boolean,
       active: Boolean, // The player who is currently drawing/making their move
       hand: card,
       discarded: [...cards] // Played cards are unshifted, discarded are pushed
     },  
     ... 
-  ],  
+  },
   cards: {
     deck: [...cards],
     played: [...cards],
