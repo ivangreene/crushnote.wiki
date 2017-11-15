@@ -5,7 +5,8 @@ A full (on the server) game state may look something like this:
     {   
       playerId: String,
       eliminated: Boolean,
-      hand: card3
+      hand: card3,
+      lastPlayed: card5
     },  
     ... 
   ],  
