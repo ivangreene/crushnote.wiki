@@ -22,6 +22,7 @@
 3-Baron:
   Choose another player and secretly compare cards with them. The player with the lower number is out of the round:
     Allow the player to choose another player and compare the cards, eliminating the player with the lowest card (a tie eliminates no one).
+    Send to all users: {attacker: User1, victim: User2, visibleCard: X}
 
 2-Priest:
   Choose one other player and see their hand:
