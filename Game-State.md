@@ -5,17 +5,18 @@ A full (on the server) game state may look something like this:
     {   
       playerId: String,
       eliminated: Boolean,
-      hand: card3,
-      lastPlayed: card5
+      active: Boolean, // The player who is currently drawing/making their move
+      hand: card,
+      discarded: [...cards] // Played cards are unshifted, discarded are pushed
     },  
     ... 
   ],  
   cards: {
-    deck: [card1, card3, card7, card5, ...],
-    played: [card3, card6, card1, ...],
-    excluded: card6 // This is the card that is set out at the beginning of the round
+    deck: [...cards],
+    played: [...cards],
+    excluded: card // This is the card that is set out at the beginning of the round
   }
 }
 ```
 
-The state that any client sees will exclude the `hand` field from all players except their own.
+The state that any client sees will exclude the `hand` field from all players except their own, and no client will see the `excluded` card.
