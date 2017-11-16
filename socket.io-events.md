@@ -15,3 +15,5 @@
 - `searchingForGame`: tells the server this client is searching for a game to join, subscribing them to events about new games ('openGame')
 
 - `joinGame`: tells the server to add this user to the game identified by gameID
+
+- `spectateGame`: tells the server to subscribe this user to public events of the game identified by gameID
