@@ -17,7 +17,8 @@ A full (on the server) game state may look something like this:
     played: [...cards],
     excluded: card // This is the card that is set out at the beginning of the round
   },
-  open: true || undefined // This will be unset if the game is active, or true if awaiting players.
+  open: Boolean, // This will be true if the game is awaiting players, false if the game has started
+  completed: Boolean
 }
 ```
 
