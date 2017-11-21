@@ -1,0 +1,2 @@
+Environment variables used throughout the project. Code is configured to read from the `.env` file automatically, or you can use regular environment variables of course.
+- `COOKIE_SECRET` - used for session related cookies.
