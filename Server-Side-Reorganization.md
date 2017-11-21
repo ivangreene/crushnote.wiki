@@ -9,7 +9,7 @@
   - [X] Better organization conventions.
 - ### `server.js` - shouldn't contain specifics such as socket logic. Just a file to pull in everything else.
   - [ ] Organize code and add more comments.
-  - [ ] Move socket chat features into `routes/`.
+  - [X] Move socket chat features into `routes/`.
 - ### `routes/` - contains both express routes and server-side socket.io logic.
-  - [ ] Create directory for socket calls.
+  - [X] Create directory for socket calls.
   - [X] Move what is now mostly in `controllers/` here.
