@@ -1,15 +1,15 @@
-- [X] `engine/` - helpers for dealing with actual game logic.
-  - Better naming conventions
-  - Move into `lib/`
-- [X] `controllers/` - an abstraction layer to DB actions.
-  - Better naming conventions
-  - Merge the `*dbCalls` files in `lib/`, as these should really be the controllers. As of now, the `controllers/` are basically only routes. Thoughts?
-- [X] `lib/` - should contain app-specific helpers, not directly DB related.
-  - Merge `engine/` here.
-  - Better organization conventions.
-- [ ] `server.js` - shouldn't contain specifics such as socket logic. Just a file to pull in everything else.
-  - Organize code and add more comments.
-  - Move socket chat features into `routes/`.
-- [X] `routes/` - contains both express routes and server-side socket.io logic.
-  - Create directory for socket calls.
-  - Move what is now mostly in `controllers/` here.
+- ### `engine/` - helpers for dealing with actual game logic.
+  - [X] Better naming conventions
+  - [X] Move into `lib/`
+- ### `controllers/` - an abstraction layer to DB actions.
+  - [X] Better naming conventions
+  - [X] Merge the `*dbCalls` files in `lib/`, as these should really be the controllers. As of now, the `controllers/` are basically only routes. Thoughts?
+- ### `lib/` - should contain app-specific helpers, not directly DB related.
+  - [X] Merge `engine/` here.
+  - [X] Better organization conventions.
+- ### `server.js` - shouldn't contain specifics such as socket logic. Just a file to pull in everything else.
+  - [ ] Organize code and add more comments.
+  - [ ] Move socket chat features into `routes/`.
+- ### `routes/` - contains both express routes and server-side socket.io logic.
+  - [ ] Create directory for socket calls.
+  - [X] Move what is now mostly in `controllers/` here.
