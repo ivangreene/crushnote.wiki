@@ -1,23 +1,32 @@
 
 
-## We have a couple Login components at the moment to use for auth
-![](https://i.imgur.com/VYTIUBE.png)
+## Landing Page now contains only one component: `<SignUp />`, I've added some quick link at the bottom to get to other pages while this is being wired up.
 
-## In the Main View we a chat lobby, and a place to show players stats and current games using PureCSS grids
+![](http://i.imgur.com/Cr4D2P3l.jpg)
 
-![](https://i.imgur.com/uDErtBk.png)
+## The `<MainView />` (accessed '/main') component uses PureCSS grids for layout and is made up of the components: 
 
+`<Stats />` which calls the database and returns Usernames and game record in a `<PlayeListDetail />` component, and has a button to incorporate a start game action.
 
-## In the rough draft game view again using PureCSS grids are components for displaying cards and their info from it's correlating json file.
+`<Chat />` Is the socket.io 'main lobby' chat component
 
+`<GameList />` Not made yet as it has no data to pull down from
 
-![](https://i.imgur.com/Ll8VkZb.png)
-
-## And a couple components to render a toggleable/draggable chat window
-![](https://i.imgur.com/q2rZBj1.png)
-![](https://i.imgur.com/e9PgMia.png)
+![](https://i.imgur.com/P2gdswu.png)
 
 
+## The work-in-progress `<GameView /> component again uses PureCSS grids for layout (accessed '/game' route)
 
-## As well as a list to see all possible cards with zooming for detail
+
+![](https://i.imgur.com/B1lhVes.png)
+
+The `<DiscardPile /> Component now shows the remaining cards in the deck on top and flips on hover to display the short 
+hand explanation of card actions.
+![](http://i.imgur.com/IGbEjt3l.jpg)
+![](http://i.imgur.com/AdpOqh0l.jpg)
+![](http://i.imgur.com/oX9MK3Nl.jpg)
+
+
+
+Show Cards stills shows a list  see all cards with zooming for detail
 ![](https://i.imgur.com/YBleEk6.png)
