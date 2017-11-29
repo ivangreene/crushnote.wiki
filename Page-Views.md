@@ -20,7 +20,11 @@
 
 ![](https://i.imgur.com/B1lhVes.png)
 
-The `<DiscardPile /> Component now shows the remaining cards in the deck on top and flips on hover to display the short 
+Players are now held in a single `<PlayerMount />` component, removed PlayerHud and TopNavBar, rendering most things on this page.
+
+![](http://i.imgur.com/vZwbMbOl.jpg)
+
+The `<DiscardPile />` Component now shows the remaining cards in the deck on top and flips on hover to display the short 
 hand explanation of card actions.
 ![](http://i.imgur.com/IGbEjt3l.jpg)
 ![](http://i.imgur.com/AdpOqh0l.jpg)
