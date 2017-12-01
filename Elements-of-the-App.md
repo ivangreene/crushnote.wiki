@@ -1,18 +1,18 @@
 ## Necessary:
 #### User Management
- [x] creation
- [x] login
- [x] logout
- [] delete
+  - [X] creation
+  - [X] login
+  - [X] logout
+  - [ ] delete
 #### Game Management
- [] room creation
+ - [ ] room creation
     - done server side, still need to do client side
- [] room joining
+ - [ ] room joining
     - use `api/games` route to see list of all games, see wiki: Game state API calls
     - done server side, still need to do client side
- [] room leaving?
+ - [ ] room leaving?
     - done server side, still need to do client side
- [] room closing (when game ends)
+ - [ ] room closing (when game ends)
     - when game ends, emit socket disconnection
 #### Game Play
  * Server logic to send correct information to correct players during play: use maps/hashes of userId and session
