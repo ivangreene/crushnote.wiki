@@ -5,11 +5,12 @@
   - [X] logout
   - [ ] delete
 #### Game Management
- - [ ] room creation
+ - [X] room creation
     - done server side, still need to do client side
- - [ ] room joining
+ - [X] room joining
     - use `api/games` route to see list of all games, see wiki: Game state API calls
     - done server side, still need to do client side
+ - [ ] start game
  - [ ] room leaving?
     - done server side, still need to do client side
  - [ ] room closing (when game ends)
